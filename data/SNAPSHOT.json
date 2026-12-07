@@ -1,5 +1,5 @@
 {
-  "pulled_on": "2026-11-30",
+  "pulled_on": "2026-12-07",
   "metr_best_p50": {
     "model": "claude_mythos_preview_early_inspect",
     "release_date": "2026-04-07",
@@ -22,101 +22,101 @@
   "eci_top10": [
     {
       "Display name": "Claude Fable 5.2",
-      "eci": "173.16",
-      "eci_ci_low": "169.73",
-      "eci_ci_high": "176.88",
+      "eci": "172.87",
+      "eci_ci_low": "169.46",
+      "eci_ci_high": "176.52",
       "date": "2026-11-09",
       "Organization": "Anthropic"
     },
     {
       "Display name": "Gemini 4 Neon",
-      "eci": "171.79",
-      "eci_ci_low": "168.42",
-      "eci_ci_high": "175.65",
+      "eci": "171.58",
+      "eci_ci_low": "168.27",
+      "eci_ci_high": "175.32",
       "date": "2026-11-18",
       "Organization": "Google DeepMind"
     },
     {
       "Display name": "GPT-6.2 Astra",
-      "eci": "171.64",
-      "eci_ci_low": "168.26",
-      "eci_ci_high": "175.45",
+      "eci": "171.38",
+      "eci_ci_low": "168.13",
+      "eci_ci_high": "174.92",
       "date": "2026-11-17",
       "Organization": "OpenAI"
     },
     {
       "Display name": "Gemini 4 Carbon",
-      "eci": "169.1",
-      "eci_ci_low": "166.14",
-      "eci_ci_high": "172.48",
+      "eci": "168.89",
+      "eci_ci_low": "166.0",
+      "eci_ci_high": "172.1",
       "date": "2026-11-10",
       "Organization": "Google DeepMind"
     },
     {
       "Display name": "GPT-6 Astra",
-      "eci": "169.09",
-      "eci_ci_low": "166.22",
-      "eci_ci_high": "172.36",
+      "eci": "168.87",
+      "eci_ci_low": "166.01",
+      "eci_ci_high": "171.94",
       "date": "2026-09-03",
       "Organization": "OpenAI"
     },
     {
-      "Display name": "Claude Opus 5.5",
-      "eci": "168.51",
-      "eci_ci_low": "165.72",
-      "eci_ci_high": "171.64",
-      "date": "2026-09-22",
-      "Organization": "Anthropic"
-    },
-    {
       "Display name": "GPT-6.1 Sol",
-      "eci": "168.49",
-      "eci_ci_low": "165.62",
-      "eci_ci_high": "171.66",
+      "eci": "168.29",
+      "eci_ci_low": "165.52",
+      "eci_ci_high": "171.41",
       "date": "2026-09-29",
       "Organization": "OpenAI"
     },
     {
+      "Display name": "Claude Opus 5.5",
+      "eci": "168.27",
+      "eci_ci_low": "165.47",
+      "eci_ci_high": "171.32",
+      "date": "2026-09-22",
+      "Organization": "Anthropic"
+    },
+    {
+      "Display name": "GPT-6.2 Sol",
+      "eci": "168.08",
+      "eci_ci_low": "165.13",
+      "eci_ci_high": "171.37",
+      "date": "2026-11-17",
+      "Organization": "OpenAI"
+    },
+    {
       "Display name": "GPT-6.1 Terra",
-      "eci": "167.35",
-      "eci_ci_low": "164.52",
-      "eci_ci_high": "170.48",
+      "eci": "167.13",
+      "eci_ci_low": "164.32",
+      "eci_ci_high": "170.17",
       "date": "2026-10-26",
       "Organization": "OpenAI"
     },
     {
       "Display name": "Claude Fable 5.1",
-      "eci": "166.94",
-      "eci_ci_low": "164.28",
-      "eci_ci_high": "169.86",
+      "eci": "166.71",
+      "eci_ci_low": "164.08",
+      "eci_ci_high": "169.58",
       "date": "2026-09-01",
       "Organization": "Anthropic"
-    },
-    {
-      "Display name": "Gemini 4 Hydrogen",
-      "eci": "166.53",
-      "eci_ci_low": "163.74",
-      "eci_ci_high": "169.59",
-      "date": "2026-11-12",
-      "Organization": "Google DeepMind"
     }
   ],
   "eci_top_open": [
     {
       "Display name": "Kimi K3.1 Pro",
-      "eci": "161.11",
+      "eci": "160.92",
       "date": "2026-10-23",
       "Organization": "Moonshot"
     },
     {
       "Display name": "DeepSeek V4.1 Flash 1017",
-      "eci": "159.39",
+      "eci": "159.23",
       "date": "2026-10-17",
       "Organization": "DeepSeek"
     },
     {
       "Display name": "Kimi K3",
-      "eci": "158.55",
+      "eci": "158.37",
       "date": "2026-07-16",
       "Organization": "Moonshot"
     }
