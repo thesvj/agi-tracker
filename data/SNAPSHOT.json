@@ -1,5 +1,5 @@
 {
-  "pulled_on": "2026-12-07",
+  "pulled_on": "2026-12-15",
   "metr_best_p50": {
     "model": "claude_mythos_preview_early_inspect",
     "release_date": "2026-04-07",
@@ -22,81 +22,81 @@
   "eci_top10": [
     {
       "Display name": "Claude Fable 5.2",
-      "eci": "172.87",
-      "eci_ci_low": "169.46",
-      "eci_ci_high": "176.52",
+      "eci": "172.35",
+      "eci_ci_low": "169.23",
+      "eci_ci_high": "175.91",
       "date": "2026-11-09",
       "Organization": "Anthropic"
     },
     {
-      "Display name": "Gemini 4 Neon",
-      "eci": "171.58",
-      "eci_ci_low": "168.27",
-      "eci_ci_high": "175.32",
-      "date": "2026-11-18",
-      "Organization": "Google DeepMind"
-    },
-    {
       "Display name": "GPT-6.2 Astra",
-      "eci": "171.38",
-      "eci_ci_low": "168.13",
-      "eci_ci_high": "174.92",
+      "eci": "170.77",
+      "eci_ci_low": "167.75",
+      "eci_ci_high": "174.29",
       "date": "2026-11-17",
       "Organization": "OpenAI"
     },
     {
-      "Display name": "Gemini 4 Carbon",
-      "eci": "168.89",
-      "eci_ci_low": "166.0",
-      "eci_ci_high": "172.1",
-      "date": "2026-11-10",
+      "Display name": "Gemini 4 Neon",
+      "eci": "170.75",
+      "eci_ci_low": "167.7",
+      "eci_ci_high": "174.28",
+      "date": "2026-11-18",
       "Organization": "Google DeepMind"
     },
     {
       "Display name": "GPT-6 Astra",
-      "eci": "168.87",
-      "eci_ci_low": "166.01",
-      "eci_ci_high": "171.94",
+      "eci": "168.5",
+      "eci_ci_low": "165.84",
+      "eci_ci_high": "171.53",
       "date": "2026-09-03",
       "Organization": "OpenAI"
     },
     {
+      "Display name": "Gemini 4 Carbon",
+      "eci": "168.45",
+      "eci_ci_low": "165.69",
+      "eci_ci_high": "171.67",
+      "date": "2026-11-10",
+      "Organization": "Google DeepMind"
+    },
+    {
       "Display name": "GPT-6.1 Sol",
-      "eci": "168.29",
-      "eci_ci_low": "165.52",
-      "eci_ci_high": "171.41",
+      "eci": "167.96",
+      "eci_ci_low": "165.22",
+      "eci_ci_high": "171.05",
       "date": "2026-09-29",
       "Organization": "OpenAI"
     },
     {
       "Display name": "Claude Opus 5.5",
-      "eci": "168.27",
-      "eci_ci_low": "165.47",
-      "eci_ci_high": "171.32",
+      "eci": "167.89",
+      "eci_ci_low": "165.29",
+      "eci_ci_high": "170.88",
       "date": "2026-09-22",
       "Organization": "Anthropic"
     },
     {
       "Display name": "GPT-6.2 Sol",
-      "eci": "168.08",
-      "eci_ci_low": "165.13",
-      "eci_ci_high": "171.37",
+      "eci": "167.58",
+      "eci_ci_low": "164.86",
+      "eci_ci_high": "170.73",
       "date": "2026-11-17",
       "Organization": "OpenAI"
     },
     {
       "Display name": "GPT-6.1 Terra",
-      "eci": "167.13",
-      "eci_ci_low": "164.32",
-      "eci_ci_high": "170.17",
+      "eci": "166.79",
+      "eci_ci_low": "164.14",
+      "eci_ci_high": "169.84",
       "date": "2026-10-26",
       "Organization": "OpenAI"
     },
     {
       "Display name": "Claude Fable 5.1",
-      "eci": "166.71",
-      "eci_ci_low": "164.08",
-      "eci_ci_high": "169.58",
+      "eci": "166.37",
+      "eci_ci_low": "163.97",
+      "eci_ci_high": "169.13",
       "date": "2026-09-01",
       "Organization": "Anthropic"
     }
@@ -104,21 +104,21 @@
   "eci_top_open": [
     {
       "Display name": "Kimi K3.1 Pro",
-      "eci": "160.92",
+      "eci": "160.93",
       "date": "2026-10-23",
       "Organization": "Moonshot"
     },
     {
       "Display name": "DeepSeek V4.1 Flash 1017",
-      "eci": "159.23",
+      "eci": "158.85",
       "date": "2026-10-17",
       "Organization": "DeepSeek"
     },
     {
-      "Display name": "Kimi K3",
-      "eci": "158.37",
-      "date": "2026-07-16",
-      "Organization": "Moonshot"
+      "Display name": "Inkling 2 Small",
+      "eci": "158.85",
+      "date": "2026-11-05",
+      "Organization": "Thinking Machines"
     }
   ],
   "epoch_best": {
@@ -140,18 +140,18 @@
     },
     "FrontierMath: Erd\u0151s": {
       "benchmark": "FrontierMath: Erd\u0151s",
-      "model": "gpt-6.2-astra_max",
-      "score": 0.1029,
-      "release_date": "2026-11-17",
+      "model": "gpt-6.3-astra_max",
+      "score": 0.3088,
+      "release_date": "2026-12-11",
       "organization": "OpenAI",
       "epoch_file": "frontiermath_erdos.csv"
     },
     "FrontierMath Tier 4 (v2)": {
       "benchmark": "FrontierMath Tier 4 (v2)",
-      "model": "claude-fable-5-2_max",
+      "model": "gpt-6.3-astra_max",
       "score": 1.0,
-      "release_date": "2026-11-09",
-      "organization": "Anthropic",
+      "release_date": "2026-12-11",
+      "organization": "OpenAI",
       "epoch_file": "frontiermath_tier_4_v2.csv"
     }
   }

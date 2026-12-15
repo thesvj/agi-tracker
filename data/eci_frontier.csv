@@ -1,47 +1,47 @@
 group,model,date,org,eci,ci_low,ci_high
-open,LLaMA-65B,2023-02-24,Meta AI,101.9,94.02,108.99
-closed,GPT-4 (Mar 2023),2023-03-14,OpenAI,121.63,117.88,124.97
-open,Llama 2-70B,2023-07-18,Meta AI,105.95,100.05,111.31
-open,Stable Beluga 2,2023-07-20,Stability AI,109.7,102.7,116.19
-open,Mixtral 8x7B,2023-12-11,Mistral AI,113.35,108.5,117.74
-closed,GPT-4 Turbo (Nov 2023),2024-01-25,OpenAI,124.8,121.62,127.83
-closed,Claude 3 Opus,2024-02-29,Anthropic,125.6,122.73,128.19
-closed,GPT-4 Turbo (Apr 2024),2024-04-09,OpenAI,125.91,122.95,128.7
-open,Mixtral 8x22B,2024-04-17,Mistral AI,118.79,114.4,122.52
-open,Llama 3-70B,2024-04-18,Meta AI,121.4,117.61,124.69
-closed,GPT-4o (May 2024),2024-05-13,OpenAI,128.11,125.42,130.67
-open,Qwen2-72B,2024-06-07,Alibaba,122.41,118.79,125.59
+open,LLaMA-65B,2023-02-24,Meta AI,102.01,93.9,109.1
+closed,GPT-4 (Mar 2023),2023-03-14,OpenAI,121.58,117.85,124.9
+open,Llama 2-70B,2023-07-18,Meta AI,106.03,100.24,111.26
+open,Stable Beluga 2,2023-07-20,Stability AI,109.62,102.28,116.17
+open,Mixtral 8x7B,2023-12-11,Mistral AI,113.31,108.37,117.67
+closed,GPT-4 Turbo (Nov 2023),2024-01-25,OpenAI,124.84,121.62,127.74
+closed,Claude 3 Opus,2024-02-29,Anthropic,125.69,122.76,128.31
+closed,GPT-4 Turbo (Apr 2024),2024-04-09,OpenAI,125.91,122.89,128.53
+open,Mixtral 8x22B,2024-04-17,Mistral AI,118.83,114.7,122.64
+open,Llama 3-70B,2024-04-18,Meta AI,121.49,117.91,124.8
+closed,GPT-4o (May 2024),2024-05-13,OpenAI,128.12,125.42,130.61
+open,Qwen2-72B,2024-06-07,Alibaba,122.49,118.91,125.67
 closed,Claude 3.5 Sonnet,2024-06-20,Anthropic,130.0,,
-open,Llama 3.1-405B,2024-07-23,Meta AI,127.92,125.11,130.54
-closed,o1-mini,2024-09-12,OpenAI,135.27,133.09,137.34
-open,Phi-4,2024-12-12,Microsoft Research,129.29,126.27,132.05
-closed,o1,2024-12-17,OpenAI,141.17,139.55,142.74
-open,DeepSeek-V3,2024-12-26,DeepSeek,131.64,129.14,134.03
-open,DeepSeek-R1,2025-01-20,DeepSeek,138.57,136.65,140.38
-closed,Gemini 2.5 Pro (Mar 2025),2025-03-31,Google DeepMind,143.95,141.97,145.9
-closed,o3,2025-04-16,OpenAI,147.03,145.53,148.52
-open,DeepSeek-R1 (May 2025),2025-05-28,DeepSeek,140.68,138.91,142.43
-closed,o3-pro,2025-06-10,OpenAI,147.43,145.58,149.35
-open,Kimi K2 (Jul 2025),2025-07-12,Moonshot,141.2,138.2,143.91
-open,Qwen3-235B-A22B-Thinking (Jul 2025),2025-07-25,Alibaba,143.27,141.37,145.13
+open,Llama 3.1-405B,2024-07-23,Meta AI,127.95,125.11,130.56
+closed,o1-mini,2024-09-12,OpenAI,135.31,133.14,137.29
+open,Phi-4,2024-12-12,Microsoft Research,129.3,126.33,132.04
+closed,o1,2024-12-17,OpenAI,141.23,139.57,142.81
+open,DeepSeek-V3,2024-12-26,DeepSeek,131.66,129.13,134.02
+open,DeepSeek-R1,2025-01-20,DeepSeek,138.61,136.7,140.42
+closed,Gemini 2.5 Pro (Mar 2025),2025-03-31,Google DeepMind,144.03,142.13,145.99
+closed,o3,2025-04-16,OpenAI,147.03,145.59,148.49
+open,DeepSeek-R1 (May 2025),2025-05-28,DeepSeek,140.74,139.02,142.41
+closed,o3-pro,2025-06-10,OpenAI,147.41,145.55,149.26
+open,Kimi K2 (Jul 2025),2025-07-12,Moonshot,141.21,138.18,143.97
+open,Qwen3-235B-A22B-Thinking (Jul 2025),2025-07-25,Alibaba,143.32,141.49,145.08
 closed,GPT-5,2025-08-07,OpenAI,150.0,,
-open,DeepSeek-V3.2-Exp,2025-09-29,DeepSeek,144.4,142.12,146.79
-closed,GPT-5 Pro,2025-10-07,OpenAI,151.33,149.46,153.31
-open,Kimi K2 Thinking,2025-11-06,Moonshot,145.44,143.6,147.27
-closed,Gemini 3 Pro,2025-11-18,Google DeepMind,152.99,151.36,154.7
-open,DeepSeek-V3.2,2025-12-01,DeepSeek,146.21,144.71,147.69
-closed,GPT-5.2 Pro,2025-12-11,OpenAI,157.33,155.02,159.87
-open,Kimi K2.5,2026-01-27,Moonshot,148.77,147.23,150.39
-closed,GPT-5.4 Pro,2026-03-05,OpenAI,160.19,157.76,162.9
-open,GLM-5.1,2026-04-07,Z.ai (Zhipu AI),150.63,148.59,152.65
-open,Kimi K2.6,2026-04-20,Moonshot,151.72,149.97,153.55
-closed,GPT-5.5 Pro,2026-04-23,OpenAI,162.69,160.06,165.56
-closed,Claude Fable 5,2026-06-09,Anthropic,163.93,161.53,166.54
-open,GLM-5.2,2026-06-16,Z.ai (Zhipu AI),153.02,151.34,154.82
-open,Kimi K3,2026-07-16,Moonshot,158.37,156.41,160.48
-closed,Claude Opus 5,2026-07-24,Anthropic,164.41,161.98,167.07
-closed,Claude Fable 5.1,2026-09-01,Anthropic,166.71,164.08,169.58
-closed,GPT-6 Astra,2026-09-03,OpenAI,168.87,166.01,171.94
-open,DeepSeek V4.1 Flash 1017,2026-10-17,DeepSeek,159.23,157.07,161.6
-open,Kimi K3.1 Pro,2026-10-23,Moonshot,160.92,158.72,163.31
-closed,Claude Fable 5.2,2026-11-09,Anthropic,172.87,169.46,176.52
+open,DeepSeek-V3.2-Exp,2025-09-29,DeepSeek,144.4,142.14,146.66
+closed,GPT-5 Pro,2025-10-07,OpenAI,151.4,149.51,153.42
+open,Kimi K2 Thinking,2025-11-06,Moonshot,145.52,143.63,147.35
+closed,Gemini 3 Pro,2025-11-18,Google DeepMind,152.99,151.4,154.8
+open,DeepSeek-V3.2,2025-12-01,DeepSeek,146.24,144.77,147.73
+closed,GPT-5.2 Pro,2025-12-11,OpenAI,157.34,155.13,159.72
+open,Kimi K2.5,2026-01-27,Moonshot,148.79,147.31,150.32
+closed,GPT-5.4 Pro,2026-03-05,OpenAI,160.17,157.84,162.75
+open,GLM-5.1,2026-04-07,Z.ai (Zhipu AI),150.68,148.67,152.73
+open,Kimi K2.6,2026-04-20,Moonshot,151.83,150.08,153.63
+closed,GPT-5.5 Pro,2026-04-23,OpenAI,162.65,160.05,165.63
+closed,Claude Fable 5,2026-06-09,Anthropic,163.76,161.51,166.37
+open,GLM-5.2,2026-06-16,Z.ai (Zhipu AI),153.1,151.56,154.8
+open,Kimi K3,2026-07-16,Moonshot,158.41,156.57,160.49
+closed,Claude Opus 5,2026-07-24,Anthropic,164.16,161.92,166.81
+closed,Claude Fable 5.1,2026-09-01,Anthropic,166.37,163.97,169.13
+closed,GPT-6 Astra,2026-09-03,OpenAI,168.5,165.84,171.53
+open,DeepSeek V4.1 Flash 1017,2026-10-17,DeepSeek,158.85,156.75,161.13
+open,Kimi K3.1 Pro,2026-10-23,Moonshot,160.93,158.79,163.31
+closed,Claude Fable 5.2,2026-11-09,Anthropic,172.35,169.23,175.91
