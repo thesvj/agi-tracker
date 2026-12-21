@@ -7,7 +7,7 @@ FrontierMath: Erdős,gpt-6.2-sol_max,0.1176,2026-11-17,OpenAI,frontiermath_erdos
 FrontierMath: Erdős,gpt-6.2-astra_max,0.1029,2026-11-17,OpenAI,frontiermath_erdos.csv
 ARC-AGI-2,GPT-6.2 Astra (XHigh),0.9583,2026-11-17,OpenAI,arc_agi_2_external.csv
 ARC-AGI-2,GPT-6.2 Astra (Max),0.9583,2026-11-17,OpenAI,arc_agi_2_external.csv
-ARC-AGI-2,GPT-6 Astra (Max),0.95,2026-09-03,OpenAI,arc_agi_2_external.csv
+ARC-AGI-2,GPT-6.3 Astra (Max),0.9583,2026-12-11,OpenAI,arc_agi_2_external.csv
 Humanity's Last Exam,GPT 6 Astra,0.548,2026-09-03,OpenAI,hle_external.csv
 Humanity's Last Exam,Fable 5.1 (xhigh),0.465,2026-09-01,Anthropic,hle_external.csv
 Humanity's Last Exam,gemini-3.1-pro-preview (thinking high),0.4644,2026-02-19,Google DeepMind,hle_external.csv
