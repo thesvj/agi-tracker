@@ -1,5 +1,5 @@
 {
-  "pulled_on": "2026-12-21",
+  "pulled_on": "2026-12-28",
   "metr_best_p50": {
     "model": "claude_mythos_preview_early_inspect",
     "release_date": "2026-04-07",
@@ -21,102 +21,102 @@
   },
   "eci_top10": [
     {
-      "Display name": "GPT-6.3 Astra",
+      "Display name": "GPT-Ada",
+      "eci": "177.25",
+      "eci_ci_low": "172.55",
+      "eci_ci_high": "182.73",
+      "date": "2026-12-21",
+      "Organization": "OpenAI"
+    },
+    {
+      "Display name": "Claude Opus 5.6",
       "eci": "174.7",
-      "eci_ci_low": "171.04",
-      "eci_ci_high": "178.85",
+      "eci_ci_low": "169.98",
+      "eci_ci_high": "180.18",
+      "date": "2026-12-21",
+      "Organization": "Anthropic"
+    },
+    {
+      "Display name": "GPT-6.3 Astra",
+      "eci": "174.66",
+      "eci_ci_low": "170.54",
+      "eci_ci_high": "179.24",
       "date": "2026-12-11",
       "Organization": "OpenAI"
     },
     {
       "Display name": "Claude Fable 5.2",
-      "eci": "172.51",
-      "eci_ci_low": "169.33",
-      "eci_ci_high": "176.05",
+      "eci": "172.09",
+      "eci_ci_low": "168.64",
+      "eci_ci_high": "175.92",
       "date": "2026-11-09",
       "Organization": "Anthropic"
     },
     {
       "Display name": "GPT-6.2 Astra",
-      "eci": "170.9",
-      "eci_ci_low": "167.9",
-      "eci_ci_high": "174.29",
+      "eci": "171.04",
+      "eci_ci_low": "167.78",
+      "eci_ci_high": "174.69",
       "date": "2026-11-17",
       "Organization": "OpenAI"
     },
     {
       "Display name": "Gemini 4 Neon",
-      "eci": "170.46",
-      "eci_ci_low": "167.55",
-      "eci_ci_high": "173.8",
+      "eci": "170.89",
+      "eci_ci_low": "167.62",
+      "eci_ci_high": "174.55",
       "date": "2026-11-18",
       "Organization": "Google DeepMind"
     },
     {
-      "Display name": "GPT-6 Astra",
-      "eci": "169.14",
-      "eci_ci_low": "166.38",
-      "eci_ci_high": "172.22",
-      "date": "2026-09-03",
-      "Organization": "OpenAI"
-    },
-    {
       "Display name": "Gemini 4 Carbon",
-      "eci": "169.05",
-      "eci_ci_low": "166.2",
-      "eci_ci_high": "172.18",
+      "eci": "169.61",
+      "eci_ci_low": "166.55",
+      "eci_ci_high": "173.11",
       "date": "2026-11-10",
       "Organization": "Google DeepMind"
     },
     {
+      "Display name": "GPT-6 Astra",
+      "eci": "169.43",
+      "eci_ci_low": "166.37",
+      "eci_ci_high": "172.84",
+      "date": "2026-09-03",
+      "Organization": "OpenAI"
+    },
+    {
       "Display name": "GPT-6.2 Sol",
-      "eci": "168.53",
-      "eci_ci_low": "165.66",
-      "eci_ci_high": "171.72",
+      "eci": "169.33",
+      "eci_ci_low": "166.13",
+      "eci_ci_high": "172.89",
       "date": "2026-11-17",
       "Organization": "OpenAI"
     },
     {
-      "Display name": "GPT-6.1 Sol",
-      "eci": "168.29",
-      "eci_ci_low": "165.57",
-      "eci_ci_high": "171.34",
-      "date": "2026-09-29",
-      "Organization": "OpenAI"
-    },
-    {
-      "Display name": "Claude Opus 5.5",
-      "eci": "168.18",
-      "eci_ci_low": "165.52",
-      "eci_ci_high": "171.17",
-      "date": "2026-09-22",
+      "Display name": "Claude Sonnet 5.6",
+      "eci": "168.94",
+      "eci_ci_low": "165.36",
+      "eci_ci_high": "172.79",
+      "date": "2026-12-21",
       "Organization": "Anthropic"
-    },
-    {
-      "Display name": "GPT-6.1 Terra",
-      "eci": "167.06",
-      "eci_ci_low": "164.38",
-      "eci_ci_high": "170.05",
-      "date": "2026-10-26",
-      "Organization": "OpenAI"
     }
   ],
   "eci_top_open": [
     {
       "Display name": "Kimi K3.1 Pro",
-      "eci": "161.1",
+      "eci": "161.08",
       "date": "2026-10-23",
       "Organization": "Moonshot"
     },
     {
       "Display name": "Tencent Hy4",
-      "eci": "160.77",
+      "eci": "160.29",
       "date": "2026-11-04",
       "Organization": "Tencent"
     },
     {
       "Display name": "Mistral 5 Flash Preview",
-      "eci": "160.37",
+      "eci": "160.13",
       "date": "2026-12-17",
       "Organization": "Mistral AI,Nvidia"
     }
@@ -140,9 +140,9 @@
     },
     "FrontierMath: Erd\u0151s": {
       "benchmark": "FrontierMath: Erd\u0151s",
-      "model": "gpt-6.3-astra_max",
-      "score": 0.3088,
-      "release_date": "2026-12-11",
+      "model": "gpt-ada_max",
+      "score": 0.368,
+      "release_date": "2026-12-21",
       "organization": "OpenAI",
       "epoch_file": "frontiermath_erdos.csv"
     },

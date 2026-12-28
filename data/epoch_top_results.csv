@@ -1,10 +1,10 @@
 benchmark,model,score,release_date,organization,epoch_file
 FrontierMath Tier 4 (v2),gpt-6.3-astra_max,1.0,2026-12-11,OpenAI,frontiermath_tier_4_v2.csv
+FrontierMath Tier 4 (v2),gpt-ada_max,1.0,2026-12-21,OpenAI,frontiermath_tier_4_v2.csv
 FrontierMath Tier 4 (v2),claude-fable-5-2_max,1.0,2026-11-09,Anthropic,frontiermath_tier_4_v2.csv
-FrontierMath Tier 4 (v2),gpt-6.2-astra_max,1.0,2026-11-17,OpenAI,frontiermath_tier_4_v2.csv
+FrontierMath: Erdős,gpt-ada_max,0.368,2026-12-21,OpenAI,frontiermath_erdos.csv
 FrontierMath: Erdős,gpt-6.3-astra_max,0.3088,2026-12-11,OpenAI,frontiermath_erdos.csv
 FrontierMath: Erdős,gpt-6.2-sol_max,0.1176,2026-11-17,OpenAI,frontiermath_erdos.csv
-FrontierMath: Erdős,gpt-6.2-astra_max,0.1029,2026-11-17,OpenAI,frontiermath_erdos.csv
 ARC-AGI-2,GPT-6.2 Astra (XHigh),0.9583,2026-11-17,OpenAI,arc_agi_2_external.csv
 ARC-AGI-2,GPT-6.2 Astra (Max),0.9583,2026-11-17,OpenAI,arc_agi_2_external.csv
 ARC-AGI-2,GPT-6.3 Astra (Max),0.9583,2026-12-11,OpenAI,arc_agi_2_external.csv
